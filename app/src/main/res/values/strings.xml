@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">shipping</string>
+    <string name="create_product">Crear Producto</string>
+    <string name="product_name">Nombre del producto</string>
+    <string name="product_cost">Costo</string>
+    <string name="product_description">Descripción</string>
+    <string name="catalog_product_id">ID de Catálogo</string>
+    <string name="save_product">Guardar Producto</string>
+    <string name="save_product_description">Botón para guardar el nuevo producto</string>
+
+    <!-- Título de la pantalla Catalog -->
+    <string name="create_catalog_product">Crear Producto de Catálogo</string>
+
+    <!-- Campos del formulario Catalog-->
+    <string name="catalog_name">Nombre</string>
+    <string name="catalog_description">Descripción</string>
+    <string name="catalog_height">Altura</string>
+    <string name="catalog_length">Largo</string>
+    <string name="catalog_width">Ancho</string>
+
+    <!-- Botón -->
+    <string name="save_catalog_product">Guardar</string>
+
+    <string name="main_title">Menú Principal</string>
+
+
+    <string name="button_products">Ver Productos y Catalogos</string>
+    <string name="button_products_description">Ir a la pantalla para ver productos y catalogos</string>
+
+    <string name="button_create_product">Crear Producto</string>
+    <string name="button_create_product_description">Ir a la pantalla para crear un producto</string>
+
+    <string name="button_create_catalog">Crear Catálogo</string>
+    <string name="button_create_catalog_description">Ir a la pantalla para crear un producto de catálogo</string>
+
+
+    <string name="spinner_placeholder">Selecciona tipo</string>
+
+</resources>

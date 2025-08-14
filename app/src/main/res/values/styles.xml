@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Estilo personalizado para TextInputLayout -->
+    <style name="CustomTextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/colorPrimary</item>
+        <item name="hintTextColor">@color/gray</item>
+        <item name="helperTextTextColor">@color/gray</item>
+    </style>
+
+    <!-- Estilo personalizado para TextInputEditText -->
+    <style name="CustomTextInputEditText">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textColorHint">@color/gray</item>
+        <item name="android:backgroundTint">@color/colorPrimary</item>
+    </style>
+</resources>

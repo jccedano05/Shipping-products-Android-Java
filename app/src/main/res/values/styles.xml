@@ -3,14 +3,105 @@
     <!-- Estilo personalizado para TextInputLayout -->
     <style name="CustomTextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
         <item name="boxStrokeColor">@color/colorPrimary</item>
-        <item name="hintTextColor">@color/gray</item>
-        <item name="helperTextTextColor">@color/gray</item>
+        <item name="hintTextColor">@color/darkGray</item>
+        <item name="helperTextTextColor">@color/darkGray</item>
+        <item name="boxBackgroundColor">@color/lightGray</item>
     </style>
 
     <!-- Estilo personalizado para TextInputEditText -->
-    <style name="CustomTextInputEditText">
-        <item name="android:textColor">@color/black</item>
-        <item name="android:textColorHint">@color/gray</item>
+    <style name="CustomTextInputEditText" parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="android:textColor">@color/textPrimaryDark</item>
+        <item name="android:textColorHint">@color/darkGray</item>
         <item name="android:backgroundTint">@color/colorPrimary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:minHeight">48dp</item>
     </style>
+
+    <!-- Estilo para Spinner si aplica -->
+    <style name="SpinnerItemStyle" parent="TextAppearance.AppCompat.Medium">
+        <item name="android:textColor">@color/textPrimaryDark</item>
+    </style>
+
+    <!-- Estilo base del TextInputLayout con OutlinedBox -->
+    <style name="Widget.Ayni.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="hintEnabled">true</item>
+        <item name="helperTextEnabled">true</item>
+        <item name="errorEnabled">true</item>
+        <item name="boxStrokeColor">@color/colorPrimary</item>
+        <item name="boxBackgroundColor">@color/white</item>
+    </style>
+
+    <!-- Estilo del EditText interno -->
+    <style name="Widget.Ayni.TextInputEditText" parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="android:textSize">16sp</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:textColor">@color/textPrimaryDark</item>
+        <item name="android:textColorHint">@color/darkGray</item>
+        <item name="backgroundTint">@color/white</item>
+    </style>
+
+    <!-- TextInputLayout estilo select -->
+    <style name="Widget.Ayni.SelectTextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="colorBackgroundFloating">@color/white</item>
+        <item name="boxStrokeColor">@color/colorPrimary</item>
+        <item name="hintTextColor">@color/hint_color</item>
+        <item name="helperTextEnabled">true</item>
+        <item name="errorEnabled">true</item>
+    </style>
+
+    <!-- AutoCompleteTextView estilo select -->
+    <style name="Widget.Ayni.SelectAutoComplete" parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="android:textColor">@color/textPrimaryDark</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="boxBackgroundColor">@color/white</item>
+    </style>
+
+    <!-- Botón primario -->
+    <style name="Widget.Ayni.ButtonPrimary" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/colorPrimary</item> <!-- Color principal -->
+        <item name="android:textColor">@color/white</item> <!-- Contraste alto -->
+        <item name="android:textSize">16sp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">48dp</item> <!-- Tamaño accesible -->
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Botón secundario / transparente -->
+    <style name="Widget.Ayni.ButtonSecondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
 </resources>

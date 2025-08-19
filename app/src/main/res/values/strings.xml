@@ -35,5 +35,15 @@
 
 
     <string name="spinner_placeholder">Selecciona tipo</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="select_country">Selecciona el Pais</string>
+    <string name="select_state">Selecciona el Estado</string>
+
+    <string name="shipment_origin">Datos Remitente</string>
+    <string name="shipment_destination">Datos Destino</string>
+
+    <string name="error_required">Requerido</string>
+
+    <string name="helper_description">Describe materiales, uso o variantes.</string>
 
 </resources>

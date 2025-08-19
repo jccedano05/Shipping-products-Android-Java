@@ -31,7 +31,7 @@ public class ProductRepository {
                 if (response.isSuccessful()) {
                     data.setValue(response.body());
                 } else {
-                    data.setValue(null); // Manejar error
+                    data.setValue(null); // Manejar error,TODO FIRE ALERT
                 }
             }
 

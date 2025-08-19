@@ -11,16 +11,15 @@ import androidx.core.view.WindowInsetsCompat;
 import androidx.lifecycle.ViewModelProvider;
 
 import com.google.android.material.button.MaterialButton;
-import com.google.android.material.textfield.TextInputEditText;
 import com.jccedano.shipping.R;
 import com.jccedano.shipping.data.repository.ProductRepository;
+import com.jccedano.shipping.ui.common.A11yTextField;
 
 public class CreateProductActivity extends AppCompatActivity {
 
     private CreateProductViewModel viewModel;
-    private TextInputEditText etName, etCost, etDescription, etCatalogId;
+    private A11yTextField fieldName, fieldCost, fieldDescription, fieldCatalogId;
     private MaterialButton btnSave;
-
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -33,29 +32,33 @@ public class CreateProductActivity extends AppCompatActivity {
             return insets;
         });
 
-        etName = findViewById(R.id.etName);
-        etCost = findViewById(R.id.etCost);
-        etDescription = findViewById(R.id.etDescription);
-        etCatalogId = findViewById(R.id.etCatalogId);
+        fieldName = findViewById(R.id.fieldName);
+        fieldCost = findViewById(R.id.fieldCost);
+        fieldDescription = findViewById(R.id.fieldDescription);
+        fieldCatalogId = findViewById(R.id.fieldCatalogId);
         btnSave = findViewById(R.id.btnSave);
-        // Configura ViewModel con factory
+
         ProductRepository repository = new ProductRepository();
         CreateProductViewModelFactory factory = new CreateProductViewModelFactory(repository);
         viewModel = new ViewModelProvider(this, factory).get(CreateProductViewModel.class);
 
         btnSave.setOnClickListener(v -> {
-            String name = etName.getText().toString().trim();
-            String cost = etCost.getText().toString().trim();
-            String description = etDescription.getText().toString().trim();
-            String catalogId = etCatalogId.getText().toString().trim();
+            boolean ok = fieldName.validate()
+                    & fieldCost.validate()
+                    & fieldDescription.validate()
+                    & fieldCatalogId.validate();
 
-            if (TextUtils.isEmpty(name) || TextUtils.isEmpty(cost) || TextUtils.isEmpty(description) || TextUtils.isEmpty(catalogId)) {
-                Toast.makeText(this, "Por favor completa todos los campos", Toast.LENGTH_SHORT).show();
+            String name = fieldName.getText().toString().trim();
+            String cost = fieldCost.getText().toString().trim();
+            String description = fieldDescription.getText().toString().trim();
+            String catalogId = fieldCatalogId.getText().toString().trim();
+
+            if (!ok) {
+                Toast.makeText(this, "Por favor corrige los campos marcados", Toast.LENGTH_SHORT).show();
                 return;
             }
 
             try {
-                // Llamada al ViewModel → Repository → API
                 viewModel.createProduct(name, cost, description, catalogId)
                         .observe(this, product -> {
                             if (product != null && product.getId() != null) {

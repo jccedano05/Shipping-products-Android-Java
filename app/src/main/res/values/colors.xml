@@ -1,12 +1,17 @@
 <resources>
-    <color name="black">#000000</color>
-    <color name="white">#ffffff</color>
 
-    <color name="colorPrimary">#2f4f99</color>
     <color name="colorPrimaryDark">#243f7c</color>
     <color name="colorAccent">#015CC5</color>
-    <color name="gray">#333333</color>
-    <color name="lightGray">#555555</color>
+    <color name="gray">#1A1A1A</color>
+    <color name="lightGray">#FAFAFA</color>
     <color name="error">#d32f2f</color> <!-- Rojo para errores -->
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="colorPrimary">#284C6F</color>
     <color name="darkGray">#333333</color>
+    <color name="textPrimaryDark">#000000</color>
+
+    <color name="screenBackground">#FAFAFA</color>
+
 </resources>

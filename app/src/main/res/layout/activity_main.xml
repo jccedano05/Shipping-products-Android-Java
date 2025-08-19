@@ -43,22 +43,22 @@
             style="@style/Widget.Material3.Button"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/button_create_product"
+            android:text="Nueva Cotizacion"
             android:textAllCaps="false"
             android:layout_marginBottom="24dp"
             app:cornerRadius="12dp"
             android:contentDescription="@string/button_create_product_description" />
 
         <!-- Botón: Crear Catálogo -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnCreateCatalog"
-            style="@style/Widget.Material3.Button"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/button_create_catalog"
-            android:textAllCaps="false"
-            app:cornerRadius="12dp"
-            android:contentDescription="@string/button_create_catalog_description" />
+<!--        <com.google.android.material.button.MaterialButton-->
+<!--            android:id="@+id/btnCreateCatalog"-->
+<!--            style="@style/Widget.Material3.Button"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="@string/button_create_catalog"-->
+<!--            android:textAllCaps="false"-->
+<!--            app:cornerRadius="12dp"-->
+<!--            android:contentDescription="@string/button_create_catalog_description" />-->
 
     </LinearLayout>
 </ScrollView>

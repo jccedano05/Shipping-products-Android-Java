@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="A11yTextField">
+        <!-- Label (se muestra como floating label del TextInputLayout) -->
+        <attr name="customFieldLabel" format="string" />
+
+        <!-- Texto de ayuda (debajo del input) -->
+        <attr name="customHelperText" format="string" />
+
+        <!-- Tipo de entrada: text|textCapWords|textMultiLine|number|numberDecimal|phone|textEmailAddress ... -->
+        <attr name="android:inputType" />
+
+        <!-- Mínimo y máximo de líneas -->
+        <attr name="android:minLines" />
+        <attr name="android:maxLines" />
+
+        <!-- Contador de caracteres -->
+        <attr name="customCounterEnabled" format="boolean" />
+        <attr name="customCounterMaxLength" format="integer" />
+
+        <!-- Campo requerido -->
+        <attr name="customRequired" format="boolean" />
+
+        <!-- Iconos de inicio / fin (opcional) -->
+        <attr name="customStartIconDrawable" format="reference" />
+        <attr name="customEndIconMode" format="enum">
+            <enum name="none" value="0" />
+            <enum name="password_toggle" value="1" />
+            <enum name="clear_text" value="2" />
+        </attr>
+
+    </declare-styleable>
+
+
+</resources>

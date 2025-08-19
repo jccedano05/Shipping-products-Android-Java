@@ -11,14 +11,14 @@ import androidx.core.view.WindowInsetsCompat;
 import androidx.lifecycle.ViewModelProvider;
 
 import com.google.android.material.button.MaterialButton;
-import com.google.android.material.textfield.TextInputEditText;
 import com.jccedano.shipping.R;
 import com.jccedano.shipping.data.repository.CatalogProductRepository;
+import com.jccedano.shipping.ui.common.A11yTextField;
 
 public class CreateCatalogProductActivity extends AppCompatActivity {
 
     private CreateCatalogProductViewModel viewModel;
-    private TextInputEditText etName, etDescription, etHeight, etLength, etWidth;
+    private A11yTextField fieldName, fieldDescription, fieldHeight, fieldLength, fieldWidth;
     private MaterialButton btnSave;
 
     @Override
@@ -32,11 +32,11 @@ public class CreateCatalogProductActivity extends AppCompatActivity {
             return insets;
         });
 
-        etName = findViewById(R.id.etName);
-        etDescription = findViewById(R.id.etDescription);
-        etHeight = findViewById(R.id.etHeight);
-        etLength = findViewById(R.id.etLength);
-        etWidth = findViewById(R.id.etWidth);
+        fieldName = findViewById(R.id.fieldName);
+        fieldDescription = findViewById(R.id.fieldDescription);
+        fieldHeight = findViewById(R.id.fieldHeight);
+        fieldLength = findViewById(R.id.fieldLength);
+        fieldWidth = findViewById(R.id.fieldWidth);
         btnSave = findViewById(R.id.btnSave);
 
         CatalogProductRepository repository = new CatalogProductRepository();
@@ -44,15 +44,24 @@ public class CreateCatalogProductActivity extends AppCompatActivity {
         viewModel = new ViewModelProvider(this, factory).get(CreateCatalogProductViewModel.class);
 
         btnSave.setOnClickListener(v -> {
-            String name = etName.getText().toString().trim();
-            String description = etDescription.getText().toString().trim();
-            String height = etHeight.getText().toString().trim();
-            String length = etLength.getText().toString().trim();
-            String width = etWidth.getText().toString().trim();
+            // Validaciones a nivel componente (required)
+            boolean ok = fieldName.validate()
+                    & fieldHeight.validate()
+                    & fieldLength.validate()
+                    & fieldWidth.validate();
+            // Nota: un solo & para evaluar todos y mostrar todos los errores
 
-            if (TextUtils.isEmpty(name) || TextUtils.isEmpty(description) || TextUtils.isEmpty(height)
-                    || TextUtils.isEmpty(length) || TextUtils.isEmpty(width)) {
-                Toast.makeText(this, "Por favor completa todos los campos", Toast.LENGTH_SHORT).show();
+            String name = fieldName.getText().toString().trim();
+            String description = fieldDescription.getText().toString().trim();
+            String height = fieldHeight.getText().toString().trim();
+            String length = fieldLength.getText().toString().trim();
+            String width = fieldWidth.getText().toString().trim();
+
+            if (!ok || TextUtils.isEmpty(description)) {
+                if (TextUtils.isEmpty(description)) {
+                    fieldDescription.setError(getString(R.string.error_required));
+                }
+                Toast.makeText(this, "Por favor corrige los campos marcados", Toast.LENGTH_SHORT).show();
                 return;
             }
 

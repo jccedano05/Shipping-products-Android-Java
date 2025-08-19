@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Cuando está enfocado -->
+    <item android:color="@color/colorPrimary" android:state_focused="true"/>
+    <!-- Cuando está habilitado pero no enfocado -->
+    <item android:color="@color/black" android:state_enabled="true"/>
+    <!-- Default -->
+    <item android:color="@color/black"/>
+</selector>

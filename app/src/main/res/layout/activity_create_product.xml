@@ -1,12 +1,10 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/create_product"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:id="@+id/create_product"
-    android:background="@color/white"
-    android:padding="0dp">
+    android:background="@color/white">
 
-    <!-- Cambié el ID de este LinearLayout -->
     <LinearLayout
         android:id="@+id/main_layout_inner"
         android:layout_width="match_parent"
@@ -15,7 +13,6 @@
         android:gravity="center_horizontal"
         android:padding="24dp">
 
-        <!-- Título -->
         <com.google.android.material.textview.MaterialTextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -25,68 +22,51 @@
             android:textColor="@color/colorPrimary"
             android:layout_marginBottom="32dp" />
 
-        <!-- Inputs -->
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        <!-- Product Name -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldName"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="@string/product_name"
-            android:layout_marginBottom="16dp">
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="@string/product_name"
+            android:inputType="textCapWords"
+            app:customRequired="true"
+            app:customCounterEnabled="true"
+            app:customCounterMaxLength="60" />
 
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/etName"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="textCapWords"
-                android:maxLines="1"/>
-        </com.google.android.material.textfield.TextInputLayout>
-
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        <!-- Product Cost -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldCost"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="@string/product_cost"
-            android:layout_marginBottom="16dp">
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="@string/product_cost"
+            android:inputType="numberDecimal"
+            app:customRequired="true" />
 
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/etCost"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="numberDecimal"
-                android:maxLines="1"/>
-        </com.google.android.material.textfield.TextInputLayout>
-
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        <!-- Product Description -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldDescription"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="@string/product_description"
-            android:layout_marginBottom="16dp">
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="@string/product_description"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:maxLines="6"
+            app:customHelperText="@string/helper_description" />
 
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/etDescription"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="textMultiLine"
-                android:minLines="3"/>
-        </com.google.android.material.textfield.TextInputLayout>
-
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        <!-- Catalog ID -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldCatalogId"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="@string/catalog_product_id"
-            android:layout_marginBottom="24dp">
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="@string/catalog_product_id"
+            android:inputType="number"
+            app:customRequired="true" />
 
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/etCatalogId"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="number"
-                android:maxLines="1"/>
-        </com.google.android.material.textfield.TextInputLayout>
-
-        <!-- Botón -->
+        <!-- Save Button -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnSave"
             style="@style/Widget.Material3.Button"
@@ -94,8 +74,7 @@
             android:layout_height="wrap_content"
             android:text="@string/save_product"
             android:textAllCaps="false"
-            app:cornerRadius="12dp"
-            android:layout_marginTop="16dp"/>
+            android:layout_marginTop="12dp" />
 
     </LinearLayout>
 </ScrollView>

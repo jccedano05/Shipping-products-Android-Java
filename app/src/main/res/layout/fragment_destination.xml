@@ -1,0 +1,135 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screenBackground">
+
+    <LinearLayout
+        android:id="@+id/main_layout_inner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/shipment_destination"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimary"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Nombre -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="Nombre"
+            app:customRequired="true"/>
+
+        <!-- Compañía -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldCompany"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="Compañía"
+            app:customRequired="false"/>
+
+        <!-- Email -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="Email"
+            app:customRequired="false"
+            android:inputType="textEmailAddress"/>
+
+        <!-- Teléfono -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="Teléfono"
+            app:customRequired="true"
+            android:inputType="phone"/>
+
+        <!-- País -->
+        <com.jccedano.shipping.ui.common.A11ySelectField
+            android:id="@+id/selectCountry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="País"
+            app:customRequired="true"/>
+
+        <!-- Estado -->
+        <com.jccedano.shipping.ui.common.A11ySelectField
+            android:id="@+id/selectState"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="Estado"
+            app:customRequired="true"/>
+
+        <!-- Ciudad -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldCity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="Ciudad"
+            app:customRequired="true"/>
+
+        <!-- Código Postal -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldPostalCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="Código Postal"
+            app:customRequired="true"/>
+
+        <!-- Colonia / distrito -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldDistrict"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="Colonia / Distrito"
+            app:customRequired="false"/>
+
+        <!-- Calle -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldStreet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="Calle"
+            app:customRequired="true"/>
+
+        <!-- Número -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            app:customFieldLabel="Número"
+            app:customRequired="true"/>
+
+        <!-- Referencia -->
+        <com.jccedano.shipping.ui.common.A11yTextField
+            android:id="@+id/fieldReference"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:customFieldLabel="Referencia"
+            app:customRequired="false"/>
+
+    </LinearLayout>
+</ScrollView>
